@@ -1,0 +1,20 @@
+# Factory working directories (contain run-specific data)
+factory/
+briefs/
+visions/
+dev-ready-artifacts/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor files
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.local
